@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            height: 80px;
+            background-color: grey;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            margin: 0 23px;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            text-decoration: none;
+            color: red;
+
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            margin: 23px 0;
+            align-items: center;
+        }
+
+        .firstsection>div {
+            width: 30%;
+        }
+
+        .leftsection {
+            font-size: 3rem;
+        }
+
+        .rightsection {
+            width: 80%;
+        }
+
+        .rightsection img {
+            width: 100%;
+            padding: 50px 0;
+
+        }
+
+        .red {
+            color: red;
+        }
+
+        .secondsection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+
+        main hr {
+            border: 0;
+            background: red;
+            height: 1.4px;
+            margin: 40px 80px;
+        }
+
+        .secondsection .box {
+            background: white;
+            width: 80vw;
+            height: 2px;
+            margin: 56px 0;
+            display: flex;
+        }
+
+        .secondsection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 100px;
+        }
+
+        .vertical-title {
+            position: relative;
+            top: 76px;
+            width: 150px;
+
+        }
+
+        .vertical-desc {
+            position: relative;
+            top: 10px;
+            color: gray;
+            width: 150px;
+            font-size: 14px;
+        }
+        .btn {
+            background: black;
+            color: white;
+            border: 2px solid white;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+
+        }
+        footer{
+            display: flex;
+            justify-content: space-evenly;
+            padding: 23px 122px;
+            margin-top: 60px;
+            background: red;
+        }
+        .footer .footer-right{
+           text-align: center;
+           color: grey;
+           padding: 12px 0;
+
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">MUZAMMIL PORTFFOLIO</div>
+            <div class="right">
+                <ul>
+                    <li> <a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Skills</a></li>
+                    <li><a href="">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+
+
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">
+                Hi i am <samp class="red">MUZAMMIL</samp> and i am web developer
+                <button class="btn">Download Resume> 
+
+                </button>
+            </div>
+            <div class="rightsection">
+                <img src="web.png" alt="">
+            </div>
+
+        </section>
+        <hr>
+        <section class="secondsection">
+            <h1>Past Experience</h1>
+            <div class="box">
+                <div class="vertical">
+
+                    <div class="vertical-title"></div>
+                    MS Expert( 2020-21)
+                    <div class="vertical-desc">
+                        An MS Excel expert is someone with advanced skills in using Microsoft Excel for data analysis,
+                        modeling, and
+                        visualization. They're proficient in:
+                        - Complex formulas and functions
+                        - Data modeling and dashboarding
+                        - Pivot tables and charts
+                        - VBA programming and macros
+                    </div>
+                </div>
+                <div class="vertical">
+                    Porject manager (2022-2023)
+                    <div class="vertical-desc">
+                        A Project Manager expert is a seasoned professional with advanced skills in managing complex
+                        projects, teams, and stakeholders. They're proficient in:
+
+                        - Strategic project planning and execution
+                        - Risk management and mitigation
+                        - Resource allocation and budgeting
+                        - Team leadership and collaboration
+                        - Stakeholder communication and management
+                    </div>
+                </div>
+                <div class="vertical">
+                    Word press(2023-2024)
+                    <div class="vertical-desc">
+                        A WordPress expert is a professional with advanced skills in designing, developing, and managing
+                        WordPress websites.
+                        They're proficient in:
+
+                        - Custom theme development
+                        - Plugin development and customization
+                        - Website optimization and performance
+                        - SEO and security best practices
+                        - Troubleshooting and debugging
+                    </div>
+                </div>
+
+                <div class="vertical">
+                    Web developer(2025-till)
+                    <div class="vertical-desc">
+                        A Web Developer expert is a professional with advanced skills in designing, building, and
+                        maintaining websites, web applications, and mobile applications. They're proficient in:
+
+                        - Front-end development (HTML, CSS, JavaScript)
+                        - Back-end development (server-side languages like PHP, Ruby, Python)
+                        - Database management and integration
+                        - Responsive design and mobile-first development
+                        - Web security and performance optimization
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-one"> 
+            MOMI'S Portfolio
+        </div> <br>
+        <div class="footer-rights">
+           copywrite &#169;www.portfolio.com | All right reserved
+        </div>
+    </footer>
+
+</body>
+
+</html>
